@@ -5,9 +5,9 @@ import (
 	"strconv"
 	"time"
 
-	wrpool "github.com/iavianm/memory_cache_wrpool"
-	wrcache "github.com/iavianm/memory_cache_wrpool/cache"
-	"github.com/iavianm/memory_cache_wrpool/workerpool"
+	wrpool "github.com/iavianm/memory-cache-wrpool"
+	wrcache "github.com/iavianm/memory-cache-wrpool/cache"
+	"github.com/iavianm/memory-cache-wrpool/workerpool"
 
 	"github.com/iavianm/books-api/internal/model"
 )
